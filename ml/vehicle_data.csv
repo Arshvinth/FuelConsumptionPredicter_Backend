@@ -1,0 +1,10 @@
+Name,Seats,EngineCC,FuelType,Category,Mileage,Price,UseType
+Toyota Aqua,5,1500,Hybrid,Hatchback,22,5500000,Family
+Honda Grace,5,1500,Hybrid,Sedan,20,6200000,Family
+Suzuki Alto,4,660,Petrol,Hatchback,25,3500000,City
+Toyota Land Cruiser,7,4500,Diesel,SUV,8,15000000,Offroad
+Nissan Leaf,5,0,Electric,Hatchback,0,6000000,Family
+Mazda Axela,5,1500,Petrol,Sedan,18,5800000,Family
+Toyota Hiace,12,3000,Diesel,Van,10,8500000,Commercial
+Honda Fit,5,1300,Hybrid,Hatchback,23,5300000,Family
+Mitsubishi Outlander,7,2000,Hybrid,SUV,15,8200000,Offroad
